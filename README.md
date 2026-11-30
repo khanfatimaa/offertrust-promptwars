@@ -91,6 +91,32 @@ npm run build
 npm run preview
 ```
 
+### Running the Tests
+```bash
+# Run the full test suite once
+npm test
+
+# Run tests in watch mode
+npm run test:watch
+
+# Open the Vitest UI
+npm run test:ui
+```
+
+The test suite uses **Vitest**, **React Testing Library** and **jsdom**.
+Configuration lives in `vitest.config.ts` and the test setup (Web Crypto,
+matchMedia, scrollTo polyfills) lives in `src/test/setup.ts`. Tests are
+co-located in `src/__tests__/`.
+
+### Type checking and production build
+```bash
+# Type-check without emitting files
+npx tsc --noEmit
+
+# Type-check + production build
+npm run build
+```
+
 ---
 
 ## 🔒 Security & Privacy Notice
